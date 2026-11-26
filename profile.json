@@ -1,0 +1,28 @@
+{
+  "user": "brnrocha",
+  "name": "Bruno Rocha",
+  "kicker": "Creative Engineer / Based in Canada",
+  "headline": ["Building digital worlds", "with code and imagination."],
+  "about": "Brazilian-born software developer in Hamilton, Canada, with more than a decade building digital products. A background in advertising and design shapes how I engineer: understand the people, make complex things easy to navigate, sweat the details. Off the clock: Three.js, 3D and visual storytelling.",
+  "links": [
+    {"label": "Portfolio", "url": "https://www.brnrocha.com/info/"},
+    {"label": "Studio", "url": "https://www.brnrocha.com/"},
+    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/bruno-rocha-9949a930/"},
+    {"label": "YouTube", "url": "https://www.youtube.com/@brnrocha.studio"},
+    {"label": "itch.io", "url": "https://brnrocha.itch.io/rockstar-in-disguise"}
+  ],
+  "work": [
+    {"slug": "ganttsy", "kicker": "Full-stack / AI product", "title": "Ganttsy",
+     "text": "Helping people turn an idea into a practical project plan: conversational interfaces, interactive Gantt boards and document workflows.",
+     "stack": ["Next.js", "TypeScript", "AI SDK", "Postgres"], "url": "https://www.brnrocha.com/info/#work"},
+    {"slug": "eztransact", "kicker": "Full-stack / Frontend foundations", "title": "EZtransact",
+     "text": "Turning paper-based investment transactions into digital workflows at Equitable, from React foundations to C# APIs and document signing.",
+     "stack": ["React", "C#", "SQL Server"], "url": "https://www.brnrocha.com/info/#work"},
+    {"slug": "vaccination", "kicker": "Mobile / CloudRaker", "title": "Vaccination Passport",
+     "text": "Passport and QR verification apps for Quebec, Newfoundland and Labrador, and Saskatchewan, built in a three-developer team.",
+     "stack": ["React Native", "TypeScript", "Redux"], "url": "https://www.brnrocha.com/info/#work"},
+    {"slug": "autotrader", "kicker": "Frontend / Marketplace", "title": "AutoTRADER",
+     "text": "Seller forms, vehicle search, an Angular platform modernization and a React app that brought inventory management in-house.",
+     "stack": ["React", "Angular", "REST"], "url": "https://www.brnrocha.com/info/#work"}
+  ]
+}
