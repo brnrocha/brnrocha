@@ -10,7 +10,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="Brazilian-born software developer in Hamilton, Canada, with more than a decade building digital products. A background in advertising and design shapes how I engineer: understand the people, make complex things easy to navigate, sweat the details. Off the clock: Three.js, 3D and visual storytelling."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="170 contributions in the last year, 1-day current streak, longest streak 6 days, 5 public repos."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="170 contributions in the last year, 0-day current streak, longest streak 6 days, 5 public repos."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg"><img src="assets/graph-light.svg" width="100%" alt="170 contributions in the last year"></picture>
 
